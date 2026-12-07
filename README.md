@@ -66,8 +66,8 @@ Follow these steps to run the project locally:
 
 **1. Clone the repository:**
 ```bash
-git clone https://github.com/YourUsername/DSC8203-School-Dropout-Uganda.git
-cd DSC8203-School-Dropout-Uganda
+git clone https://github.com/shamimkyatuheire5-svg/DSC8203-DATA-SCIENCE-LIFECYCLE-EXAM
+cd DSC8203-DATA-SCIENCE-LIFECYCLE-EXAM
 ```
 
 **2. Create and activate a virtual environment:**
