@@ -1,0 +1,17 @@
+# Virtual Environment
+myenv/
+venv/
+__pycache__/
+*.pyc
+
+# Raw Data 
+data_source/
+data/raw/
+*.dta
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
